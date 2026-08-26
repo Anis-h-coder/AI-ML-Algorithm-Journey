@@ -313,14 +313,13 @@ Documentation
 ## 🌱 Purpose
 
 This repository documents my continuous journey of learning and building in **Artificial Intelligence and Machine Learning**.
-
 Rather than only learning concepts theoretically, I aim to understand them by **implementing, experimenting, evaluating, and building with them**.
 
 ---
 
 ## 👩‍💻 Author
 
-**Anish**
+**Anish Fathima**
 Artificial Intelligence & Data Science
 
 ---
