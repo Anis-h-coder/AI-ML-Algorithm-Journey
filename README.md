@@ -320,8 +320,7 @@ Rather than only learning concepts theoretically, I aim to understand them by **
 
 ## 👩‍💻 Author
 
-**Ani**
-
+**Anish**
 Artificial Intelligence & Data Science
 
 ---
