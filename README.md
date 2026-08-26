@@ -150,7 +150,6 @@ AI-ML-Algorithm-Journey/
 │   ├── Day-01/
 │   │   ├── Linear-Regression/
 │   │   ├── Logistic-Regression/
-│   │   └── KNN/
 │   │
 │   ├── Day-02/
 │   └── ...
